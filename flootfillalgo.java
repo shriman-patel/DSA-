@@ -34,7 +34,7 @@ class Solution {
               if(j+1 < image[0].length && image[i][j+1] == val){
                 image[i][j+1] = newColor;
                 q.add(new int[]{i,j+1});
-
+//  cdfbdbfdk
             }
         }
         return image;
